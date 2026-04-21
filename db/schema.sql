@@ -1,0 +1,1 @@
+-- No database required — static landing page with UI-only email form. Content is hardcoded in HTML with no user data storage or backend integration.
